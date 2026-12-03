@@ -1,6 +1,6 @@
 // Thabat service worker: caches the app shell so it opens offline.
 // Live market data (TradingView, Binance, Finnhub) always goes to the network.
-const CACHE = 'thabat-v3';
+const CACHE = 'thabat-v4';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
@@ -29,7 +29,7 @@ self.addEventListener('fetch', e => {
     return;
   }
   // Same-origin: network first (so updates arrive), cache as fallback.
-  e.respondWith(fetch(req).then(res => {
+  e.respondWith(fetch(req,{cache:'no-cache'}).then(res => {
     if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
     return res;
   }).catch(() => caches.match(req).then(hit => hit || caches.match('./index.html'))));
