@@ -1,0 +1,22 @@
+{
+  "name": "Thabat — Patient Capital",
+  "short_name": "Thabat",
+  "description": "A patient-capital market dashboard, portfolio tracker and personal rules companion.",
+  "id": "./",
+  "start_url": "./#markets",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0a08",
+  "theme_color": "#0b0a08",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Portfolio", "url": "./#portfolio", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Chart", "url": "./#chart", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "My Rules", "url": "./#rules", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}
